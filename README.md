@@ -52,6 +52,9 @@ A custom DIY mini handheld console powered by an STM32 microcontroller, built to
 
 ## Gallery
 
+### Enclosure IDEA
+<img src="images/enclosure_idea.png">
+
 ### Hardware used
 <img src="images/hardware_used.jpg">
 
